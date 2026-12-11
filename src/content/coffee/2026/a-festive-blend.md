@@ -10,15 +10,16 @@ brewMethod: v60
 grindSize: '28'
 waterTemp: '96'
 ratio: '1:15'
-origin: 'Blend: Ethiopia Natural (23%), Colombia Natural (64%), Colombia Cinnamon (13%)'
-region: See image
-producer: See image
-farm: See image
-variety: See image
+origin: 'Blend: Ethiopia & Colombia'
+region: Various
+producer: Various
+farm: Various
+variety: SL 28, SL 34, Batian, Ruiru 11
 elevation: ''
-process: Anoxic Natural and Carbonic Macerated Honey plus adjuncts
+process: 2x Anoxic Natural and Carbonic Macerated Honey plus adjuncts
 processDetails: |-
-  
+  Ethiopia Natural (23%), Colombia Natural (64%), Colombia Cinnamon (13%)
+
   The first component of this blend was selected all the way back in February, at a cupping table at the Daye Bensa dry mill in Addis Ababa. At the time we identified it as an excellent special prep Ethiopian with heaps of strawberry truffle flavours and intensely citrus-y, and it duly went into our booked lots. Upon arrival in August, we noted it tasting a bit like the pink quality street chocolates - and the seed was planted. When it looked like it would be coming up for a release slot in November/December, we made the call to start building the blend around it.
 
   Blending a top of the line expensive nanolot that's tasting at its absolute peak is madness but we've never let economical sense stop us on that. We had milk chocolate, strawberry crème, orange to hand - but we needed more. We went through multiple tables of samples looking for the right combinations, until we came across a just landed (in the middle of November, when most roasters have already launched their Christmas coffee) sample from returning producer Yulieth Mora and her farm Villa Pastora. Cherries from the Rosado variety tend to be incredibly sugary and sweet, and it's very easy to push the ferment hard as all that sugar fuels the microbes responsible. Cupping this two stage fermented anoxic natural showed an incredibly winey, big, bold result with more citrus and even some baking spice, the sort of lot that we tend to love for blending for something like Colourful, and we knew the moment our first spoon dipped in that it was the perfect match for the Bocha. The Bocha acts as the clean(er), brighter, lower body coffee adding top notes and lift, the Villa Pastora is the sweetness, the body, heft and depth.
