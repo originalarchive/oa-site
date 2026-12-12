@@ -7,8 +7,8 @@ status: Open
 roaster: Scenery
 roasterUrl: https://scenery.coffee
 brewMethod: v60
-grindSize: '28'
-waterTemp: '96'
+grindSize: '25'
+waterTemp: '90'
 ratio: '1:15'
 origin: 'Blend: Ethiopia & Colombia'
 region: Various
@@ -35,7 +35,9 @@ brewNotes: |-
 
   2nd V60 (glass). 1:15, 94, c26. low agitation. Less astringent, still somewhat bitter. Still huge choc orange and cinnamon. 
 
-  Next... try lower temp. Scenery recommends 90 degrees.
+  3rd v60 glass 1:16 90° c28 three pour. Bloom 25%, high agitation 25%, low agitation 50%. Great sweetness, lots of spices, lower choc/orange, less bitter but still astringent. 
+
+  Next, 1:15. Keep everything else as 3rd.
 image: Scenery-Festive-blend-ceffee-description-2026.jpeg
 ratingFlavor: 4
 ratingBody: 3
