@@ -3,7 +3,7 @@ draft: false
 roastDate: 2026-10-14
 year: ''
 name: 'NDIMA-INI AA #036'
-status: Open
+status: Finished
 roaster: Scenery
 roasterUrl: ''
 brewMethod: V60
