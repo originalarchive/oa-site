@@ -3,7 +3,7 @@ draft: false
 roastDate: 2026-11-12
 year: ''
 name: El Paraiso
-status: Open
+status: Finished
 roaster: Skylark
 roasterUrl: https://www.skylark.coffee
 brewMethod: V60 Glass
