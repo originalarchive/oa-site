@@ -3,7 +3,7 @@ draft: false
 roastDate: 2026-12-04
 year: ''
 name: A Festive Blend
-status: Open
+status: Finished
 roaster: Scenery
 roasterUrl: https://scenery.coffee
 brewMethod: v60
@@ -37,7 +37,7 @@ brewNotes: |-
 
   3rd v60 glass 1:16 90° c28 three pour. Bloom 25%, high agitation 25%, low agitation 50%. Great sweetness, lots of spices, lower choc/orange, less bitter but still astringent. 
 
-  Next, 1:15. Keep everything else as 3rd.
+  By 21st Dec this had mellowed into a lovely brew. Especially 1:16 using my new four pour method. Name TBC!
 image: Scenery-Festive-blend-ceffee-description-2026.jpeg
 ratingFlavor: 4
 ratingBody: 3
