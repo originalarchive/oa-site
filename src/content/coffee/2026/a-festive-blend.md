@@ -6,10 +6,10 @@ name: A Festive Blend
 status: Finished
 roaster: Scenery
 roasterUrl: https://scenery.coffee
-brewMethod: v60
-grindSize: '25'
-waterTemp: '90'
-ratio: '1:15'
+brewMethod: v60 - Glass
+grindSize: '27'
+waterTemp: 93 dropping to 86
+ratio: '1:16'
 origin: 'Blend: Ethiopia & Colombia'
 region: Various
 producer: Various
