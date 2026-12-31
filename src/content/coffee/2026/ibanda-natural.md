@@ -8,7 +8,7 @@ roaster: Skylark
 roasterUrl: https://www.skylark.coffee
 brewMethod: v60 - Glass
 grindSize: '24'
-waterTemp: '94'
+waterTemp: 94; 94; 89; 85
 ratio: '1:15.5'
 origin: Uganda
 region: Rwenzori mountains
@@ -26,7 +26,7 @@ ratingBody: 3
 ratingAcidity: 1
 ratingSweetness: 1
 ratingFinish: 2
-ratingOverall: Meh
+ratingOverall: Good
 ---
 
 Skylark notes: Guava, Strawberry, Sorrel
